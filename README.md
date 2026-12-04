@@ -1,2 +1,2 @@
-#### Hello fellow humans
-### I'm cyphenstyne
+#### Hello fellow humans!
+### <strong>I'm cyphenstyne</strong>
