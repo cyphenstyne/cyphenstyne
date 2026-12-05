@@ -1,2 +1,2 @@
-<img src="./Neongenesis_banner.svg" />
+<img src="./Evangalion_banner.svg" />
 
