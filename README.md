@@ -1,2 +1,1 @@
-<img src="./Evangalion_banner.svg" />
-<img src="./Intro.svg" />
+<img src="./GH_Profile.svg" />
