@@ -1,1 +1,1 @@
-<img src="./GH_Profile.svg" />
+<img src="./GitHub_Profile.svg" />
